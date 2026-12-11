@@ -1,0 +1,153 @@
+
+> backend-express@1.0.0 test
+> node --test
+
+TAP version 13
+# Subtest: SportApp HTTP integration (Prisma test double)
+    # Subtest: health
+    ok 1 - health
+      ---
+      duration_ms: 57.466386
+      type: 'test'
+      ...
+    # Subtest: register, password hash and safe response
+    ok 2 - register, password hash and safe response
+      ---
+      duration_ms: 631.398884
+      type: 'test'
+      ...
+    # Subtest: duplicate email
+    ok 3 - duplicate email
+      ---
+      duration_ms: 5.73892
+      type: 'test'
+      ...
+    # Subtest: reject privilege escalation
+    ok 4 - reject privilege escalation
+      ---
+      duration_ms: 5.59685
+      type: 'test'
+      ...
+    # Subtest: reject short password
+    ok 5 - reject short password
+      ---
+      duration_ms: 4.992054
+      type: 'test'
+      ...
+    # Subtest: wrong password
+    ok 6 - wrong password
+      ---
+      duration_ms: 332.377017
+      type: 'test'
+      ...
+    # Subtest: login user and admin
+    ok 7 - login user and admin
+      ---
+      duration_ms: 332.584627
+      type: 'test'
+      ...
+    # Subtest: me
+    ok 8 - me
+      ---
+      duration_ms: 7.346454
+      type: 'test'
+      ...
+    # Subtest: no token
+    ok 9 - no token
+      ---
+      duration_ms: 3.954687
+      type: 'test'
+      ...
+    # Subtest: invalid token
+    ok 10 - invalid token
+      ---
+      duration_ms: 2.90771
+      type: 'test'
+      ...
+    # Subtest: expired token
+    ok 11 - expired token
+      ---
+      duration_ms: 3.960542
+      type: 'test'
+      ...
+    # Subtest: user cannot create
+    ok 12 - user cannot create
+      ---
+      duration_ms: 5.494367
+      type: 'test'
+      ...
+    # Subtest: invalid price
+    ok 13 - invalid price
+      ---
+      duration_ms: 5.680975
+      type: 'test'
+      ...
+    # Subtest: admin create
+    ok 14 - admin create
+      ---
+      duration_ms: 7.709243
+      type: 'test'
+      ...
+    # Subtest: shared list and detail
+    ok 15 - shared list and detail
+      ---
+      duration_ms: 5.801049
+      type: 'test'
+      ...
+    # Subtest: user cannot edit or delete
+    ok 16 - user cannot edit or delete
+      ---
+      duration_ms: 7.058453
+      type: 'test'
+      ...
+    # Subtest: PUT validates mandatory fields
+    ok 17 - PUT validates mandatory fields
+      ---
+      duration_ms: 6.127203
+      type: 'test'
+      ...
+    # Subtest: PUT and PATCH updates
+    ok 18 - PUT and PATCH updates
+      ---
+      duration_ms: 10.176276
+      type: 'test'
+      ...
+    # Subtest: invalid and absent id
+    ok 19 - invalid and absent id
+      ---
+      duration_ms: 9.336327
+      type: 'test'
+      ...
+    # Subtest: role change enforced immediately
+    ok 20 - role change enforced immediately
+      ---
+      duration_ms: 3.897609
+      type: 'test'
+      ...
+    # Subtest: admin delete and missing detail
+    ok 21 - admin delete and missing detail
+      ---
+      duration_ms: 6.842733
+      type: 'test'
+      ...
+    # Subtest: OpenAPI and Swagger page
+    ok 22 - OpenAPI and Swagger page
+      ---
+      duration_ms: 15.802455
+      type: 'test'
+      ...
+    1..22
+ok 1 - SportApp HTTP integration (Prisma test double)
+  ---
+  duration_ms: 1501.252967
+  type: 'test'
+  ...
+1..1
+# tests 23
+# suites 0
+# pass 23
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1707.940372
